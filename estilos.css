@@ -1,0 +1,462 @@
+		#body1 {
+	
+		    font-family: Arial, Helvetica, sans-serif;
+		    
+		   
+		    background-image: url("fondopipo.jpg") ;
+		    
+		    background-size: cover;      
+		    background-repeat: no-repeat; 
+		    background-position: center;  
+		    margin: 0;
+		      padding: 0;
+		}
+
+		#body2 {
+		
+		    font-family: Arial, Helvetica, sans-serif;
+		   	background-image: url("paraiso.jpg") ;
+            
+            background-size: cover;      
+            background-repeat: no-repeat; 
+            background-position: center; 
+		    margin: 0;
+		      padding: 0;
+		}
+
+		#body3 {
+			
+				    font-family: Arial, Helvetica, sans-serif;
+				   	background-image: url("fondopipa.jpg") ;
+				   	
+				   	background-size: cover;      
+				   	background-repeat: no-repeat; 
+				   	background-position: center; 
+				    margin: 0;
+				      padding: 0;
+				}
+
+		#body4 {
+		
+		    font-family: Arial, Helvetica, sans-serif;
+		    
+		   
+		    background-image: url("fondopipita.jpg") ;
+		    
+		    background-size: cover;      
+		    background-repeat: no-repeat; 
+		    background-position: center;  
+		    margin: 0;
+		      padding: 0;
+		}
+
+        #body5 {
+        
+            font-family: Arial, Helvetica, sans-serif;
+            
+           
+            background-image: url("fondopipita.jpg") ;
+            
+            background-size: cover;      
+            background-repeat: no-repeat; 
+            background-position: center;  
+            margin: 0;
+              padding: 0;
+        }
+
+        #body6 {
+        
+            font-family: Arial, Helvetica, sans-serif;
+            
+           
+            background-image: url("fondopipita.jpg") ;
+            
+            background-size: cover;      
+            background-repeat: no-repeat; 
+            background-position: center;  
+            margin: 0;
+              padding: 0;
+        }
+
+
+		#titulo {
+			color: white;
+			text-align: center;
+			margin-top: -10px;
+		}
+
+		#cabeza {
+			background-color: #005f99;
+		    text-align: center;
+		    padding-top: 10px;
+		    padding-bottom: 10px;
+		    height: 50px;
+		}
+
+
+		#menu {
+			background-color: #003f63;
+			text-align: center;
+			padding: 5px 0;
+		}
+
+		
+
+		#menu a {
+            display: inline-block;
+            padding: 12px 20px;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 12px;
+            height: 25px;
+        }
+
+        #menu a:hover {
+            background-color: #005f99;
+        }
+
+        #subtitulo {
+        		    color: white;
+        		    margin: 0;
+        		    margin-top: -10px; 
+        		    font-size: 14px;
+        		}
+
+        #pietexto {
+        	text-align: center;
+        	color: white;
+        	
+
+        }
+
+        #piepagina {
+
+        		background-color: #005f99;
+        	    height: 30px;
+        	    position: fixed;
+        	    bottom: 0;
+        	    left: 0;
+        	    width: 100%;
+        	    padding: 15px;
+
+        }
+
+        .bloque {
+            background-color: rgba(255, 255, 255, 0.8);
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;    
+            margin-top: 50px;   
+            width: 1800px;
+            margin-left: 40px;
+        }
+
+        .bloque h2, .bloque h3 {
+            margin-top: 0;
+            color: #005f99;
+        }
+
+        .habitaciones {
+            overflow: hidden; 
+        }
+
+        .tipo-habitacion {
+            float: left;
+            width: 30%;
+            margin-right: 3.333%;
+            margin-bottom: 15px;
+            border: 1px solid #003f63;
+            border-width: 5px;
+            padding: 10px 15px;
+            box-sizing: border-box;
+
+
+
+        }
+
+        .tipo-habitacion:last-child {
+            margin-right: 0;
+        }
+
+        .tipo-habitacion h4 {
+            margin-top: 0;
+            color: #005f99;
+
+        }
+
+        #imagen {
+            height: 340px;
+            margin-left: -5px;
+        }
+
+        .servicios {
+            background-color: rgba(255, 255, 255, 0.8);
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border: 1px solid #dddddd;
+           
+            width: 500px;
+            height: 500px;
+            margin-top: 50px;
+            margin-left: 627px;
+
+        }
+
+        #servicioshotel {
+        	color: #003f63;
+        	text-align: center;
+        }
+
+        #serviciowifi {
+        	margin-left: 30px;
+        	color: #005f99;
+        }
+
+        .servicios2 {
+            background-color: rgba(255, 255, 255, 0.5);
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border: 1px solid #dddddd;
+           
+            width: 70px;
+            height: 370px;
+            margin-top: -452px;
+            margin-left: 1185px;
+
+
+        }
+
+        #imagenwifi {
+            width: 60px;
+            height: 65px;
+            margin-top: 17px;
+        }
+
+        #imagenatencion {
+            width: 40px;
+            height: 45px;
+            margin-top: 28px;
+            margin-left: 12px;
+        }
+
+        #imagenhuevos {
+            width: 40px;
+            height: 45px;
+            margin-top: 29px;
+            margin-left: 12px;
+        }
+
+        #imagenpincina {
+            width: 50px;
+            height: 45px;
+            margin-top: 29px;
+            margin-left: 8px;
+        }
+
+        #infoservicios {
+        	margin-left: 30px;
+        	font-size: 12px;
+        }
+
+        .contacto {
+            background-color: rgba(255, 255, 255, 0.8);
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border: 1px solid #dddddd;
+           
+            width: 500px;
+            height: 500px;
+            margin-top: 50px;
+            margin-left: 700px;
+
+        }
+
+        #contactohotel {
+        	color: #003f63;
+        	text-align: center;
+        }
+
+        #telefono {
+        	margin-left: 30px;
+        	color: #005f99;
+        }
+
+        #infocontacto {
+        	margin-left: 30px;
+        	font-size: 12px;
+        }
+
+        #descubre {
+
+                background-color: rgba(255, 255, 255, 0.8);
+                padding: 20px;
+                margin-bottom: 20px;
+                border-radius: 8px;
+                border: 1px solid #dddddd;
+               
+                width: 500px;
+                height: 200px;
+                margin-top: 230px;
+                margin-left: 390px;
+
+            
+        }
+
+        #descubretitulo {
+            margin-left: 50px;
+            color: #003f63;
+        }
+
+        #descubresubtitulo {
+            color: #005f99;
+            margin-left: 50px;
+        }
+
+        #botonreserva {
+            background-color: #005f99;
+            
+            display: inline-block;
+            height: 50px;
+            text-align: center;
+            margin-left: 50px;
+            margin-top: 10px;
+            width: 170px;
+            text-align: center; 
+            line-height: 50px; 
+            text-decoration: none;
+            color: white;
+        }
+
+        #palmera {
+            width: 60px;
+            height: 50px;
+            margin-left: 323px;
+            margin-top: -158px;
+        }
+
+        #ejemplo {
+
+                background-color: rgba(255, 255, 255, 0.5);
+                padding: 20px;
+               
+                border-radius: 8px;
+                border: 1px solid #dddddd;
+               
+                width: 130px;
+                height: 200px;
+                margin-top: -260px;
+                margin-left: 940px;
+
+            
+        }
+
+        #ejemplo2 {
+            color: #003f63;
+        }
+
+        #imagenrelax {
+
+            width: 34px;
+            height: 30px;
+            margin-left: 83px;
+            margin-top: -184px;
+        }
+
+        #imagensol {
+
+            width: 32px;
+            height: 30px;
+            margin-left: 83px;
+            margin-top: -118px;
+        }
+
+        #imagenplacer {
+
+            width: 32px;
+            height: 30px;
+            margin-left: 83px;
+            margin-top: -58px;
+        }
+
+        .gracias {
+            background-color: rgba(255, 255, 255, 0.8);
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border: 1px solid #dddddd;
+           
+            width: 500px;
+            height: 200px;
+            margin-top: 180px;
+            margin-left: 685px;
+
+        }
+
+        #gracias {
+            text-align: center;
+            margin-top: 70px;
+            color: #005f99;
+        }
+
+        #gracias2 {
+            text-align: center;
+            margin-top: 30px;
+            color: #005f99;
+        }
+
+        .reservas {
+            background-color: rgba(255, 255, 255, 0.8);
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border: 1px solid #dddddd;
+           
+            width: 500px;
+            height: 500px;
+            margin-top: 50px;
+            margin-left: 675px;
+
+        }
+
+        #tituloreserva {
+            text-align: center;
+            color: #003f63;
+        }
+
+        #textonormal {
+            color: #005f99;
+            margin-left: 35px;
+        }
+
+        #inputsreservas {
+            margin-left: 35px;
+            border-radius: 3px;
+            border-color: #003f63;
+            background-color: #B5D9F7;
+
+        }
+
+        #options {
+            margin-left: 35px;
+        }
+
+        #enviar {
+            margin-left: 300px;
+            margin-top: -70px;
+            border-radius: 3px;
+            border-color: #003f63;
+            background-color: #B5D9F7;
+            height: 70px;
+            width: 150px;
+        }
+
+        input::placeholder {
+            color: black;
+        }
+
+        input[type="submit"] {
+            color: blue;   
+        }
